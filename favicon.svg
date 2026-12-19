@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Scott Property">
+  <rect width="64" height="64" rx="14" fill="#FFFFFF"/>
+  <g transform="translate(4 3) scale(0.875)">
+    <path d="M8 30 L32 10 L56 30" fill="none" stroke="#ED702D" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M41.5 36.5 C40 33.5 36.5 32 32 32 C26.5 32 22.5 34.5 22.5 38.5 C22.5 43 27 44.3 32 45.5 C37 46.7 41.5 48 41.5 52.5 C41.5 56.5 37.5 59 32 59 C27.5 59 24 57.3 22.5 54.5" fill="none" stroke="#431407" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
